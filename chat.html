@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>VibeConnect Chat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h2>Anonymous Chat 💬</h2>
+    <p id="matchInfo"></p>
+
+    <div id="chatBox" style="height:200px; overflow-y:auto; border:1px solid #ccc; padding:10px;">
+    </div>
+
+    <input type="text" id="messageInput" placeholder="Type message..." style="width:80%;">
+    <button onclick="sendMessage()">Send</button>
+
+    <br><br>
+    <button onclick="endChat()" style="background:red;">End Chat</button>
+</div>
+
+<script src="chat.js"></script>
+</body>
+</html>
